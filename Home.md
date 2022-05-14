@@ -1,1 +1,1 @@
-Welcome to Git wiki! this is mheeca
+Welcome to Git wiki!
